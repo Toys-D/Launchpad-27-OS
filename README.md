@@ -9,7 +9,7 @@
 
 The classic Launchpad, back on macOS 27. Apple removed Launchpad in macOS 26 and replaced it with the Apps view in Spotlight: no folders, no order of your own. Launchpad 27 OS brings back the full-screen grid of all your apps, with your pages, your folders and your order.
 
-**[Download Launchpad-27-OS-1.2.1.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.2.1/Launchpad-27-OS-1.2.1.dmg)** · macOS 27 · Apple Silicon · free · *[Russian version below](#по-русски)*
+**[Download Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · free · *[Russian version below](#по-русски)*
 
 <img src="images/en/banner.jpg" alt="Launchpad 27 OS: the classic Launchpad for macOS 27">
 
@@ -17,6 +17,8 @@ The classic Launchpad, back on macOS 27. Apple removed Launchpad in macOS 26 and
 
 | | |
 |:---:|:---:|
+| <img src="images/en/free.jpg" alt="Free placement: icons in any cells of the grid, with empty spaces between them"> | <img src="images/en/order.jpg" alt="Settings, Layout section: Icon order set to Free"> |
+| **New in 1.3 — free placement:** put icons in any cell and leave empty spaces | **Icon order:** In a row, Free or Alphabetical |
 | <img src="images/en/folder.jpg" alt="An open folder over the blurred grid"> | <img src="images/en/select.jpg" alt="Eight icons selected by dragging a rectangle"> |
 | **Folders:** drop one app on another, folders inside folders | **Select a rectangle:** drag from an empty spot, move them all at once |
 | <img src="images/en/search.jpg" alt="Search results for the letter c"> | <img src="images/en/settings.jpg" alt="Settings open over Launchpad"> |
@@ -26,18 +28,61 @@ The classic Launchpad, back on macOS 27. Apple removed Launchpad in macOS 26 and
 
 Pinch with your thumb and three fingers, press **F4**, or click the Dock icon, and every app is in front of you. Swipe between pages, type to search, drag an icon onto another one to make a folder. Your old Launchpad folders and order come back on the first launch, if the Mac still has its database.
 
-## What it does
+## New in 1.3
 
-- **The full-screen grid.** All your apps over the blurred wallpaper, with pages, page dots and a search field. Columns, rows, icon size and labels are yours to choose.
-- **Opens the way you like.** The Dock icon, F4 or any shortcut you choose, a pinch with the thumb and three fingers on the trackpad, or a hot corner.
-- **Folders.** Drop an app on another to make a folder, rename it, page through it. Folders can hold folders.
-- **Many icons at once.** Select with ⌘-click or by dragging a rectangle from an empty spot, then move the selection to any page or into a folder in one go.
-- **Search.** Starts as you type, by the app names you see in your language; Return opens the result.
-- **Tidy by itself.** New apps appear on their own, deleted apps disappear. Apps you never use can be hidden and brought back from Settings.
-- **Your old layout.** On the first launch, folders and order are imported from the old Launchpad if its database is still on the Mac.
-- **Live settings.** Settings open over Launchpad, so every change to the grid, icons and background is visible at once.
-- **Updates itself.** Checks GitHub once a week; one click in Settings ▸ Updates installs the new version.
-- **11 languages.** It follows the system language, or you can pick another one in Settings ▸ General. See [Supported languages](#supported-languages).
+- **Free placement.** Settings ▸ Layout ▸ Icon order ▸ **Free**: put an icon in any cell of the home screen and leave empty spaces, the way you arrange a desk. Drop on an empty cell and nothing else moves; drop on the edge of an icon and its neighbours shift only up to the nearest empty cell.
+- **Alphabetical order.** Icon order ▸ **Alphabetical** sorts apps and folders by name, inside folders too. Your own arrangement is kept: switch back and every icon returns to its place.
+- **Move to Screen.** Right-click an icon ▸ **Move to Screen** shows every screen as a small thumbnail of its icons. Pick one, or **New Screen**, and the icon moves there while you stay where you are.
+- **Menu on an empty spot.** Right-click an empty spot for **New Folder** (it appears right where you clicked) and **Settings…**.
+- **Folders that are easy to make.** Cover at least 60% of another icon and release: it's a folder at once, no waiting. Less than that, and the icon simply takes the place.
+- **The folder stays open** while you drag icons out of it, so you can take out several in a row.
+- **Selected icons travel in a row,** in their order on the screen, and land exactly as you see them.
+- **F-keys stay with the apps that need them.** If Launchpad opens with a bare F-key, file managers, terminals and virtual machines still get that key while they are in front. Add your own apps in Settings ▸ Opening.
+
+## Everything it does
+
+**The grid**
+- All your apps full-screen over the blurred wallpaper, with pages, page dots and a search field.
+- Columns, rows, icon size and labels are yours to choose; blur and dimming of the background too.
+- Three icon orders: **In a row** (like the classic Launchpad), **Free** (any cell, with empty spaces) and **Alphabetical**.
+- New apps appear by themselves, deleted apps disappear.
+
+**Opening and closing**
+- The Dock icon, F4 or any shortcut you choose, a pinch with the thumb and three fingers on the trackpad, or a hot corner.
+- Opening, closing and page animations with adjustable speed.
+- Opens at login if you want it to.
+- The Dock icon's menu lists your folders and apps.
+
+**Folders**
+- Drop an app on another to make a folder; drop more apps on it to add them.
+- Rename folders, page through them, keep folders inside folders.
+- Take an app out by dragging it out or with **Take Out of Folder**.
+
+**Arranging**
+- Drag icons between places and pages; hold an icon at the screen edge to flip the page.
+- **Move to Screen** with thumbnails of every screen, or straight to a new screen.
+- **Compact Pages** closes the gaps; **Reset Layout** and **Re-import from the Old Launchpad** start over.
+
+**Many icons at once**
+- Select with ⌘-click, with **Select** in the icon's menu, or by dragging a rectangle from an empty spot.
+- Drag the selection anywhere: the icons travel in a row and land side by side.
+- Put the selection into a folder, make a **New Folder** from it, move it to another screen or hide it.
+
+**Search and keyboard**
+- Search starts as you type, by the app names you see in your language; Return opens the result.
+- Arrow keys move between icons, Return opens, Esc steps back: search, folder, selection, Launchpad.
+
+**Hiding and deleting**
+- Hide apps you never use and bring them back from Settings ▸ Hidden Apps.
+- Press and hold an icon, or hold Option, to make the icons jiggle and delete apps with ×. You choose whether × appears on App Store apps only or on any app you installed.
+
+**Your old layout**
+- On the first launch, folders and order are imported from the old Launchpad if its database is still on the Mac.
+
+**Settings**
+- Settings open over Launchpad, so every change to the grid, icons and background shows at once.
+- Updates itself: checks GitHub once a week; one click in Settings ▸ Updates installs the new version.
+- 11 languages, see [Supported languages](#supported-languages).
 
 ## Supported languages
 
@@ -81,10 +126,11 @@ macOS remembers the choice: this copy of Launchpad opens by itself from now on. 
 - **Open:** the Launchpad icon in the Dock, F4, a pinch with the thumb and three fingers, or a hot corner (Settings ▸ Opening). If the trackpad's own pinch gesture is on in System Settings, turn it off, or both will react.
 - **Close:** Esc, a click on an empty spot, or opening an app.
 - **Pages:** swipe on the trackpad, scroll the mouse wheel, or ⌘← / ⌘→.
-- **Arrange:** drag an icon; drop it on another app to make a folder. Press and hold an icon, or hold Option, to make the icons jiggle and delete apps with ×.
-- **Right-click an icon:** Put in Folder, Select, Hide from Launchpad, Show in Finder, Delete…; a folder can also be renamed, and an app inside a folder can be taken out.
-- **Several at once:** ⌘-click icons or drag a rectangle from an empty spot. Then drag the selection to any place, or right-click it for Put in Folder and New Folder. Esc deselects.
-- **Settings:** Launchpad ▸ Settings… (⌘,) or right-click the Dock icon. Sections on the left: General, Grid, Opening, Animations, Background, Delete buttons, Hidden Apps, Layout, Updates and About.
+- **Arrange:** drag an icon. In **Free** order it lands in the cell under it; cover another icon by 60% or more to make a folder. Press and hold an icon, or hold Option, to make the icons jiggle and delete apps with ×; click an empty spot to stop.
+- **Right-click an icon:** Put in Folder, Move to Screen, Select, Hide from Launchpad, Show in Finder, Delete…; a folder can also be renamed, and an app inside a folder can be taken out.
+- **Right-click an empty spot:** New Folder, Settings….
+- **Several at once:** ⌘-click icons or drag a rectangle from an empty spot. Then drag the selection to any place, or right-click it for Put in Folder, New Folder and Move to Screen. Esc deselects.
+- **Settings:** Launchpad ▸ Settings… (⌘,), right-click an empty spot, or right-click the Dock icon. Sections on the left: General, Grid, Opening, Animations, Background, Delete buttons, Hidden Apps, Layout, Updates and About.
 
 <img src="images/en/about.jpg" alt="The About section in Settings: developer, contacts and support">
 
@@ -112,7 +158,7 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 
 **Launchpad 27 OS** — классический Launchpad, снова в macOS 27. Apple убрала Launchpad в macOS 26 и заменила его просмотром «Программы» в Spotlight — без папок и без своего порядка. Launchpad 27 OS возвращает полноэкранную сетку всех программ: ваши страницы, ваши папки, ваш порядок.
 
-**[Скачать Launchpad-27-OS-1.2.1.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.2.1/Launchpad-27-OS-1.2.1.dmg)** · macOS 27 · Apple Silicon · бесплатно
+**[Скачать Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · бесплатно
 
 <img src="images/ru/banner.jpg" alt="Launchpad 27 OS — классический Launchpad для macOS 27">
 
@@ -120,6 +166,8 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 
 | | |
 |:---:|:---:|
+| <img src="images/ru/free.jpg" alt="Свободное расположение: иконки в любых клетках сетки, с пустыми местами между ними"> | <img src="images/ru/order.jpg" alt="Настройки, раздел «Раскладка»: порядок иконок «Свободно»"> |
+| **Новое в 1.3 — свободное расположение:** ставьте иконки в любые клетки и оставляйте пустые места | **Порядок иконок:** «Подряд», «Свободно» или «По алфавиту» |
 | <img src="images/ru/folder.jpg" alt="Открытая папка поверх размытой сетки"> | <img src="images/ru/select.jpg" alt="Восемь иконок выделены рамкой"> |
 | **Папки:** программа на программу — и папка готова, в папке могут быть папки | **Выделение рамкой:** потяните с пустого места и перенесите все разом |
 | <img src="images/ru/search.jpg" alt="Результаты поиска по букве «к»"> | <img src="images/ru/settings.jpg" alt="Настройки открыты поверх Launchpad"> |
@@ -129,18 +177,61 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 
 Сведите большой и три пальца, нажмите **F4** или щёлкните значок в Dock — и все программы перед вами. Листайте страницы, набирайте название для поиска, бросьте иконку на другую — получится папка. Папки и порядок старого Launchpad вернутся при первом запуске, если на Mac осталась его база.
 
-### Возможности
+### Новое в 1.3
 
-- **Сетка на весь экран.** Все программы поверх размытых обоев, со страницами, точками страниц и полем поиска. Число столбцов и рядов, размер иконок и подписи настраиваются.
-- **Открывается как удобно.** Значок в Dock, F4 или любое сочетание на ваш выбор, сведение большого и трёх пальцев на трекпаде или активный угол.
-- **Папки.** Бросьте программу на другую — получится папка; её можно переименовать и листать. В папке могут быть папки.
-- **Много иконок сразу.** Выделите ⌘-щелчком или рамкой с пустого места и перенесите на любую страницу или в папку одним движением.
-- **Поиск.** Начинается сразу при наборе, по названиям программ на вашем языке; Return открывает найденное.
-- **Порядок сам собой.** Новые программы появляются сами, удалённые исчезают. Ненужные можно скрыть и вернуть в настройках.
-- **Старая раскладка.** При первом запуске папки и порядок переносятся из старого Launchpad, если на Mac осталась его база.
-- **Живые настройки.** Настройки открываются поверх Launchpad: каждое изменение сетки, иконок и фона видно сразу.
-- **Обновляется сам.** Раз в неделю проверяет GitHub, а новую версию ставит одно нажатие в «Настройки ▸ Обновления».
-- **11 языков.** По умолчанию — язык системы, другой можно выбрать в «Настройки ▸ Общие». Список — в разделе [«Поддерживаемые языки»](#поддерживаемые-языки).
+- **Свободное расположение.** «Настройки ▸ Раскладка ▸ Порядок иконок ▸ **Свободно**»: ставьте иконку в любую клетку главного экрана и оставляйте пустые места — как раскладываете вещи на столе. В пустую клетку иконка встаёт, и больше ничего не двигается; на край чужой иконки — соседи сдвигаются только до ближайшей пустой клетки.
+- **По алфавиту.** «Порядок иконок ▸ **По алфавиту**» упорядочивает программы и папки по названию, и внутри папок тоже. Ваша раскладка сохраняется: переключитесь обратно — и каждая иконка вернётся на своё место.
+- **Переместить на экран.** Правая кнопка на иконке ▸ **«Переместить на экран»** показывает каждый экран маленькой миниатюрой с его иконками. Выберите нужный или **«Новый экран»** — иконка переедет туда, а вы останетесь где были.
+- **Меню на пустом месте.** Правая кнопка на пустом месте — **«Новая папка»** (появляется прямо там, где щёлкнули) и **«Настройки…»**.
+- **Папки собираются легко.** Накройте другую иконку хотя бы на 60% и отпустите — папка готова сразу, без ожидания. Меньше — иконка просто встанет на это место.
+- **Папка остаётся открытой,** пока вы выносите из неё иконки, — можно вынести несколько подряд.
+- **Выделенные едут одним рядом,** в порядке на экране, и встают ровно так, как их видно.
+- **F-клавиши остаются программам, которым они нужны.** Если Launchpad открывается голой F-клавишей, файловые менеджеры, терминалы и виртуальные машины получают её, пока они впереди. Свои программы добавляются в «Настройки ▸ Открытие».
+
+### Все возможности
+
+**Сетка**
+- Все программы на весь экран поверх размытых обоев, со страницами, точками страниц и полем поиска.
+- Число столбцов и рядов, размер иконок и подписи настраиваются, размытие и затемнение фона тоже.
+- Три порядка иконок: **«Подряд»** (как в классическом Launchpad), **«Свободно»** (любые клетки, с пустыми местами) и **«По алфавиту»**.
+- Новые программы появляются сами, удалённые исчезают.
+
+**Открытие и закрытие**
+- Значок в Dock, F4 или любое сочетание на ваш выбор, сведение большого и трёх пальцев на трекпаде или активный угол.
+- Анимации появления, скрытия и листания с настраиваемой скоростью.
+- Запуск при входе в систему, если нужно.
+- В меню значка в Dock — ваши папки и программы.
+
+**Папки**
+- Бросьте программу на другую — получится папка; бросайте на неё ещё — они добавятся.
+- Папки можно переименовывать и листать, в папке могут быть папки.
+- Программу можно вынести из папки перетаскиванием или пунктом **«Вынуть из папки»**.
+
+**Расстановка**
+- Перетаскивайте иконки между местами и страницами; задержите иконку у края экрана — страница перелистнётся.
+- **«Переместить на экран»** с миниатюрами всех экранов или сразу на новый экран.
+- **«Уплотнить страницы»** убирает пустые места; **«Сбросить раскладку»** и **«Импортировать заново из старого Launchpad»** — начать сначала.
+
+**Много иконок сразу**
+- Выделение ⌘-щелчком, пунктом **«Выделить»** в меню иконки или рамкой с пустого места.
+- Перетащите выделенные куда угодно — они едут одним рядом и встают рядом друг с другом.
+- Выделенные можно положить в папку, сделать из них **«Новую папку»**, перенести на другой экран или скрыть.
+
+**Поиск и клавиатура**
+- Поиск начинается сразу при наборе, по названиям программ на вашем языке; Return открывает найденное.
+- Стрелки переходят между иконками, Return открывает, Esc отступает на шаг: поиск, папка, выделение, Launchpad.
+
+**Скрытие и удаление**
+- Ненужные программы можно скрыть и вернуть в «Настройки ▸ Скрытые приложения».
+- Долгое нажатие на иконку или зажатый Option — иконки качаются, программы удаляются крестиком. Вы выбираете, у каких программ крестик: только из App Store или у любых установленных вами.
+
+**Старая раскладка**
+- При первом запуске папки и порядок переносятся из старого Launchpad, если на Mac осталась его база.
+
+**Настройки**
+- Настройки открываются поверх Launchpad: каждое изменение сетки, иконок и фона видно сразу.
+- Обновляется сам: раз в неделю проверяет GitHub, а новую версию ставит одно нажатие в «Настройки ▸ Обновления».
+- 11 языков — список в разделе [«Поддерживаемые языки»](#поддерживаемые-языки).
 
 ### Поддерживаемые языки
 
@@ -184,10 +275,11 @@ macOS запомнит выбор: эта копия Launchpad дальше от
 - **Открыть:** значок Launchpad в Dock, F4, сведение большого и трёх пальцев или активный угол («Настройки ▸ Открытие»). Если в системных настройках трекпада включён свой жест сведения, выключите его, иначе сработают оба.
 - **Закрыть:** Esc, щелчок по пустому месту или запуск программы.
 - **Страницы:** свайп по трекпаду, колесо мыши или ⌘← / ⌘→.
-- **Расстановка:** перетащите иконку; брошенная на другую программу, она образует папку. Долгое нажатие на иконку или зажатый Option — иконки качаются, программы удаляются крестиком.
-- **Правая кнопка на иконке:** «Положить в папку», «Выделить», «Скрыть из Launchpad», «Показать в Finder», «Удалить…»; папку можно переименовать, программу из папки — вынуть.
-- **Несколько сразу:** ⌘-щелчок по иконкам или рамка с пустого места. Потом выделенные перетаскиваются куда угодно, а правой кнопкой — «Положить в папку» и «Новая папка». Esc снимает выделение.
-- **Настройки:** Launchpad ▸ «Настройки…» (⌘,) или правой кнопкой по значку в Dock. Разделы слева: «Общие», «Сетка», «Открытие», «Анимации», «Фон», «Крестики удаления», «Скрытые приложения», «Раскладка», «Обновления» и «Программа».
+- **Расстановка:** перетащите иконку. В порядке «Свободно» она встаёт в клетку под собой; накройте другую иконку на 60% и больше — получится папка. Долгое нажатие на иконку или зажатый Option — иконки качаются, программы удаляются крестиком; щелчок по пустому месту — перестают.
+- **Правая кнопка на иконке:** «Положить в папку», «Переместить на экран», «Выделить», «Скрыть из Launchpad», «Показать в Finder», «Удалить…»; папку можно переименовать, программу из папки — вынуть.
+- **Правая кнопка на пустом месте:** «Новая папка», «Настройки…».
+- **Несколько сразу:** ⌘-щелчок по иконкам или рамка с пустого места. Потом выделенные перетаскиваются куда угодно, а правой кнопкой — «Положить в папку», «Новая папка» и «Переместить на экран». Esc снимает выделение.
+- **Настройки:** Launchpad ▸ «Настройки…» (⌘,), правой кнопкой по пустому месту или по значку в Dock. Разделы слева: «Общие», «Сетка», «Открытие», «Анимации», «Фон», «Крестики удаления», «Скрытые приложения», «Раскладка», «Обновления» и «Программа».
 
 <img src="images/ru/about.jpg" alt="Раздел «Программа» в настройках: разработчик, контакты и поддержка">
 
