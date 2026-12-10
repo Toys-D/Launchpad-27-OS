@@ -7,7 +7,16 @@
 [![Downloads](https://img.shields.io/github/downloads/Toys-D/Launchpad-27-OS/total?color=informational)](https://github.com/Toys-D/Launchpad-27-OS/releases)
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 
-The classic Launchpad, back on macOS 27. Apple removed Launchpad in macOS 26 and replaced it with the Apps view in Spotlight: no folders, no order of your own. Launchpad 27 OS brings back the full-screen grid of all your apps, with your pages, your folders and your order.
+The classic Launchpad is back on macOS 27, and it does more than ever. Apple removed Launchpad in macOS 26 and replaced it with the Apps view in Spotlight: no folders, no order of your own. Launchpad 27 OS brings back the full-screen grid of all your apps, with your pages, your folders and your order, just as you remember it.
+
+And it adds what Apple's Launchpad never had:
+
+- **Free placement:** put icons in any cell and leave empty spaces, or sort everything alphabetically in one click.
+- **Folders inside folders,** and a right-click menu that puts any icon into any folder.
+- **Many icons at once:** select with a rectangle or ⌘-click and move them together, into a folder or to another screen.
+- **Move to Screen** with thumbnails of every page.
+- **Your grid, your look:** columns, rows, icon size, background blur and animations are all yours to set, with every change visible at once.
+- **Hide apps** you never use, open Launchpad with any shortcut you like, and pick any of 11 languages.
 
 **[Download Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · free · *[Russian version below](#по-русски)*
 
@@ -156,7 +165,16 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 
 ## По-русски
 
-**Launchpad 27 OS** — классический Launchpad, снова в macOS 27. Apple убрала Launchpad в macOS 26 и заменила его просмотром «Программы» в Spotlight — без папок и без своего порядка. Launchpad 27 OS возвращает полноэкранную сетку всех программ: ваши страницы, ваши папки, ваш порядок.
+**Launchpad 27 OS** — классический Launchpad снова в macOS 27, и умеет он больше, чем раньше. Apple убрала Launchpad в macOS 26 и заменила его просмотром «Программы» в Spotlight — без папок и без своего порядка. Launchpad 27 OS возвращает полноэкранную сетку всех программ: ваши страницы, ваши папки, ваш порядок — таким, каким вы его помните.
+
+И добавляет то, чего у Launchpad от Apple никогда не было:
+
+- **Свободное расположение:** ставьте иконки в любые клетки и оставляйте пустые места — или упорядочьте всё по алфавиту одним нажатием.
+- **Папки внутри папок** и меню правой кнопки, чтобы положить любую иконку в любую папку.
+- **Много иконок сразу:** выделите рамкой или ⌘-щелчком и перенесите вместе — в папку или на другой экран.
+- **«Переместить на экран»** с миниатюрами всех страниц.
+- **Своя сетка и свой вид:** столбцы, ряды, размер иконок, размытие фона и анимации настраиваются, и каждое изменение видно сразу.
+- **Скрытие ненужных программ,** открытие любым сочетанием клавиш на ваш выбор и любой из 11 языков.
 
 **[Скачать Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · бесплатно
 
