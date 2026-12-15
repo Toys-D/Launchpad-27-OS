@@ -18,7 +18,7 @@ And it adds what Apple's Launchpad never had:
 - **Your grid, your look:** columns, rows, icon size, background blur and animations are all yours to set, with every change visible at once.
 - **Hide apps** you never use, open Launchpad with any shortcut you like, and pick any of 11 languages.
 
-**[Download Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · free · *[Russian version below](#по-русски)*
+**[Download Launchpad-27-OS-1.3.1.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3.1/Launchpad-27-OS-1.3.1.dmg)** · macOS 27 · Apple Silicon · free · *[Russian version below](#по-русски)*
 
 <img src="images/en/banner.jpg" alt="Launchpad 27 OS: the classic Launchpad for macOS 27">
 
@@ -54,6 +54,7 @@ Pinch with your thumb and three fingers, press **F4**, or click the Dock icon, a
 - All your apps full-screen over the blurred wallpaper, with pages, page dots and a search field.
 - Columns, rows, icon size and labels are yours to choose; blur and dimming of the background too.
 - Three icon orders: **In a row** (like the classic Launchpad), **Free** (any cell, with empty spaces) and **Alphabetical**.
+- Change the grid and nothing gets scattered: icons that no longer fit move into the free space of the next screens, and when the grid grows back they return to their own screens and cells.
 - New apps appear by themselves, deleted apps disappear.
 
 **Opening and closing**
@@ -176,7 +177,7 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 - **Своя сетка и свой вид:** столбцы, ряды, размер иконок, размытие фона и анимации настраиваются, и каждое изменение видно сразу.
 - **Скрытие ненужных программ,** открытие любым сочетанием клавиш на ваш выбор и любой из 11 языков.
 
-**[Скачать Launchpad-27-OS-1.3.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3/Launchpad-27-OS-1.3.dmg)** · macOS 27 · Apple Silicon · бесплатно
+**[Скачать Launchpad-27-OS-1.3.1.dmg](https://github.com/Toys-D/Launchpad-27-OS/releases/download/v1.3.1/Launchpad-27-OS-1.3.1.dmg)** · macOS 27 · Apple Silicon · бесплатно
 
 <img src="images/ru/banner.jpg" alt="Launchpad 27 OS — классический Launchpad для macOS 27">
 
@@ -212,6 +213,7 @@ Launchpad 27 OS is free: use it at home and at work and share the original DMG. 
 - Все программы на весь экран поверх размытых обоев, со страницами, точками страниц и полем поиска.
 - Число столбцов и рядов, размер иконок и подписи настраиваются, размытие и затемнение фона тоже.
 - Три порядка иконок: **«Подряд»** (как в классическом Launchpad), **«Свободно»** (любые клетки, с пустыми местами) и **«По алфавиту»**.
+- Сетку можно менять, ничего не разбрасывая: не поместившиеся иконки встают в свободные места следующих экранов, а когда сетка снова увеличится, возвращаются на свои экраны и в свои клетки.
 - Новые программы появляются сами, удалённые исчезают.
 
 **Открытие и закрытие**
